@@ -1,0 +1,46 @@
+# Shipping
+Q: How long does shipping take?
+A: Standard shipping takes 3-5 business days within India. Express shipping is 1-2 business days in metro cities. International orders take 7-14 business days depending on destination and customs clearance.
+
+Q: Which carriers do you use?
+A: We primarily ship through BlueDart, Delhivery, and Ecom Express for domestic orders, and DHL/FedEx for international orders. The carrier is assigned based on pin code and weight.
+
+Q: Do you ship to PO boxes?
+A: No, we do not ship to PO boxes. A physical street address is required for all deliveries so the carrier can hand over the package.
+
+# Returns and Refunds
+Q: What is your return policy?
+A: You can return most items within 15 days of delivery for a full refund, provided the item is unused and in original packaging. Some categories like innerwear, groceries, and customized items are non-returnable.
+
+Q: How do I start a return?
+A: Go to My Orders, select the order, and click "Return Item". You will receive a pickup confirmation within 24 hours and a refund within 5-7 business days after the item is picked up and inspected.
+
+Q: When will I get my refund?
+A: Refunds are processed to the original payment method within 5-7 business days after we receive the returned item. UPI and wallet refunds are usually instant, while credit card refunds can take up to 10 business days to reflect on your statement.
+
+# Payments
+Q: What payment methods do you accept?
+A: We accept UPI, credit cards, debit cards, net banking, popular wallets (Paytm, PhonePe, Amazon Pay), and Cash on Delivery for eligible pin codes and order values under Rs. 5000.
+
+Q: Why did my payment fail?
+A: Payments can fail due to incorrect OTP, insufficient balance, bank downtime, or 3D Secure verification timeouts. If the amount is debited but the order is not placed, it will be auto-reversed to your account within 5-7 business days.
+
+Q: Is my payment information secure?
+A: Yes. All payments are processed through PCI-DSS compliant gateways. We never store your full card number or CVV on our servers.
+
+# Orders
+Q: Can I cancel my order?
+A: You can cancel an order for free any time before it is marked as "Shipped". Once shipped, you will need to refuse delivery or initiate a return after delivery.
+
+Q: Can I change the shipping address after placing an order?
+A: Address changes are allowed only while the order is in "Processing" status. Contact support with your order ID and the new address as soon as possible.
+
+Q: How do I track my order?
+A: Once shipped, you receive a tracking ID via email and SMS. You can also track in real time from the My Orders page.
+
+# Account
+Q: How do I reset my password?
+A: On the login page, click "Forgot Password", enter your registered email, and follow the link sent to your inbox. The reset link expires in 30 minutes for security.
+
+Q: How do I delete my account?
+A: Email support@example.com from your registered email to request account deletion. Active orders must be completed or cancelled before the account can be removed.
